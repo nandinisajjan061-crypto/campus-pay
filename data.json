@@ -1,0 +1,152 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "CampusPay Admin",
+      "usn": "ADMIN",
+      "email": "admin@campuspay.local",
+      "password": "Admin@12345",
+      "role": "admin"
+    },
+    {
+      "id": 1797790576384,
+      "name": "channabasava",
+      "usn": "3RB24CS029",
+      "email": "channugornale18@gmail.com",
+      "password": "Channu@1234+",
+      "role": "student"
+    },
+    {
+      "id": 1797790696006,
+      "name": "nandini",
+      "usn": "3RB24CS050",
+      "email": "nandinisajjan061@gmail.com",
+      "password": "nanduu@24",
+      "role": "student"
+    },
+    {
+      "id": 1797791241337,
+      "name": "ben stocks",
+      "usn": "3RB24CS001",
+      "email": "stocks@123",
+      "password": "stocks@123",
+      "role": "student"
+    }
+  ],
+  "fees": [
+    {
+      "id": 1797791018562,
+      "userId": 1797790696006,
+      "title": "COLLAGE fees",
+      "total": 125000,
+      "dueDate": "2006-05-24"
+    },
+    {
+      "id": 1797791044050,
+      "userId": 1797790576384,
+      "title": "COLLAGE fees",
+      "total": 155000,
+      "dueDate": "2006-10-24"
+    },
+    {
+      "id": 1797791311290,
+      "userId": 1797791241337,
+      "title": "COLLAGE fees",
+      "total": 250000,
+      "dueDate": "2005-12-03"
+    },
+    {
+      "id": 1797791724316,
+      "userId": 1797791241337,
+      "title": "COLLAGE fees",
+      "total": 300000,
+      "dueDate": "2027-01-10"
+    },
+    {
+      "id": 1797792017587,
+      "userId": 1797790696006,
+      "title": "bus fees",
+      "total": 15000,
+      "dueDate": "2027-01-10"
+    },
+    {
+      "id": 1797792019773,
+      "userId": 1797790576384,
+      "title": "bus fees",
+      "total": 15000,
+      "dueDate": "2027-01-10"
+    },
+    {
+      "id": 1797792023113,
+      "userId": 1797790576384,
+      "title": "bus fees",
+      "total": 15000,
+      "dueDate": "2027-01-10"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1797791138982,
+      "feeId": 1797791018562,
+      "userId": 1797790696006,
+      "amount": 125000,
+      "transactionId": "CP-1305E49213",
+      "status": "SUCCESS",
+      "date": "2026-12-20T18:25:38.983Z"
+    },
+    {
+      "id": 1797791356484,
+      "feeId": 1797791311290,
+      "userId": 1797791241337,
+      "amount": 10000,
+      "transactionId": "CP-9D46AF4592",
+      "status": "SUCCESS",
+      "date": "2026-12-20T18:29:16.484Z"
+    },
+    {
+      "id": 1797791815907,
+      "feeId": 1797791311290,
+      "userId": 1797791241337,
+      "amount": 100000,
+      "transactionId": "CP-4AA0A6FD3E",
+      "status": "SUCCESS",
+      "date": "2026-12-20T18:36:55.907Z"
+    },
+    {
+      "id": 1797791889894,
+      "feeId": 1797791311290,
+      "userId": 1797791241337,
+      "amount": 30000,
+      "transactionId": "CP-4E177065A2",
+      "status": "SUCCESS",
+      "date": "2026-12-20T18:38:09.894Z"
+    },
+    {
+      "id": 1797791896129,
+      "feeId": 1797791724316,
+      "userId": 1797791241337,
+      "amount": 300000,
+      "transactionId": "CP-311C425157",
+      "status": "SUCCESS",
+      "date": "2026-12-20T18:38:16.129Z"
+    },
+    {
+      "id": 1797791915811,
+      "feeId": 1797791311290,
+      "userId": 1797791241337,
+      "amount": 110000,
+      "transactionId": "CP-6BFE87053B",
+      "status": "SUCCESS",
+      "date": "2026-12-20T18:38:35.811Z"
+    },
+    {
+      "id": 1797792067646,
+      "feeId": 1797792017587,
+      "userId": 1797790696006,
+      "amount": 15000,
+      "transactionId": "CP-511744DB30",
+      "status": "SUCCESS",
+      "date": "2026-12-20T18:41:07.646Z"
+    }
+  ]
+}
